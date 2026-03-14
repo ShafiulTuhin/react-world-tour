@@ -1,0 +1,13 @@
+#root {
+  max-width: 1320px;
+  margin: 0 auto;
+}
+.loading {
+  color: red;
+}
+
+.visited-img {
+  width: 20px;
+  height: 12px;
+  margin-left: 20px;
+}

@@ -1,0 +1,38 @@
+.country {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.country-details {
+  border: 2px solid purple;
+  background-color: aqua;
+  width: 290px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+}
+.country-visited {
+  background-color: burlywood;
+}
+.img-class {
+  width: 100%;
+  height: 200px;
+}
+
+.btn {
+  border: 2px solid purple;
+  background-color: blueviolet;
+  padding: 10px 20px;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* =====Small Devices===== */
+@media only screen and (min-width: 200px) and (max-width: 575px) {
+  .country-details {
+    width: 100%;
+  }
+}
