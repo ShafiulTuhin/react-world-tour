@@ -8,8 +8,18 @@ const Countries = ({ countryPromise }) => {
   const [visitedCountries, setVisitedCountries] = useState([]);
 
   const handleVisitedCountry = (country) => {
-    const newVisited = [...visitedCountries, country];
-    setVisitedCountries(newVisited);
+    const exists = visitedCountries.some(
+      (visited) => visited.name.common === country.name.common,
+    );
+
+    if (!exists) {
+      setVisitedCountries([...visitedCountries, country]);
+    } else {
+      const removeVisited = visitedCountries.filter(
+        (visited) => visited.cca3.cca3 !== country.cca3.cca3,
+      );
+      setVisitedCountries(removeVisited);
+    }
   };
   console.log(visitedCountries);
 
